@@ -40,7 +40,7 @@ dependencies = [
     # Interactive web maps
     "folium>=0.15.0",
     # Cloud-native formats
-    "zarr>=2.16.1",
+    "zarr>=3.1.0",  # 3.0.x lacks create_array(data=); 2.x lacks LocalStore
     "pyarrow>=14.0.1",
     # Web API framework
     "fastapi>=0.109.0",
